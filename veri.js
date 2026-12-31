@@ -2,7 +2,7 @@
 // Yeni kayıt: bir { ... }, satırını kopyala, tırnak içlerini değiştir.
 // Yazının içinde çift tırnak (") kullanma, tek tırnak (’) kullan.
 const HABERLER = [
-  { baslik: "Son Dakika", tarih: "31.12.2026", metin: "LMKP Partisi adayı Baran Kara oldu." },  
+  { baslik: "LMKP'den Aday!", tarih: "31.12.2026", metin: "LMKP Partisi adayı Baran Kara oldu." },  
   { baslik: "SOQSOQ dijital portalı açıldı", tarih: "31.12.2026", metin: "Cumhuriyetimiz artık çevrim içi." },
   { baslik: "Aday tanıtımları başladı", tarih: "31.12.2026", metin: "Adayları inceleyin." },
 ];
